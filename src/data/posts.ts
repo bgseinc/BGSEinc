@@ -34,6 +34,9 @@ export const posts: Post[] = [
     date: '2026-09-29',
     category: 'Media',
     tags: ['Brittany Gilman', 'Podcast', 'Urban Pitch'],
+    cover: '/images/blog/urban-pitch/1.webp',
+    coverAlt: 'Brittany Gilman with the hosts of the Urban Pitch Podcast',
+    coverFit: 'contain',
     excerpt:
       'BGSE CEO Brittany Gilman joined the Urban Pitch Podcast to talk about her career, from snowboard halfpipe to the USC football weight room to some of the biggest events in sport.',
     blocks: [

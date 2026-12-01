@@ -1,5 +1,10 @@
 // Generated: available widths per image (see README). Last entry is the original width.
 export const imageSizes: Record<string, number[]> = {
+"/images/blog/urban-pitch/1.webp": [
+640,
+1000,
+1672
+],
 "/images/blog/acosta-bulls/1.webp": [
 640,
 1000,
