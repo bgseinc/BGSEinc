@@ -29,6 +29,30 @@ const yt = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
 
 export const posts: Post[] = [
   {
+    slug: 'brittany-gilman-joins-the-urban-pitch-podcast',
+    title: 'Brittany Gilman joins the Urban Pitch Podcast',
+    date: '2026-09-29',
+    category: 'Media',
+    tags: ['Brittany Gilman', 'Podcast', 'Urban Pitch'],
+    excerpt:
+      'BGSE CEO Brittany Gilman joined the Urban Pitch Podcast to talk about her career, from snowboard halfpipe to the USC football weight room to some of the biggest events in sport.',
+    blocks: [
+      {
+        type: 'p',
+        html: 'BGSE CEO Brittany Gilman joined the latest episode of the Urban Pitch Podcast to discuss her diverse career in sports, which has taken her from snowboard halfpipe to the USC football weight room and on to some of the biggest sporting events in the world.',
+      },
+      {
+        type: 'p',
+        html: 'The full episode is available on YouTube, with audio on Apple Podcasts and Spotify. Urban Pitch’s write-up was also featured on Yahoo Sports.',
+      },
+      {
+        type: 'cta',
+        href: 'https://sports.yahoo.com/articles/sports-renaissance-woman-brittany-gilman-164000308.html',
+        label: 'Read it on Yahoo Sports',
+      },
+    ],
+  },
+  {
     slug: 'bhayshul-tuten-explosive-week-10-jaguars-8-2',
     title: 'Bhayshul Tuten Powers the Jaguars to 8-2',
     date: '2026-11-15',
