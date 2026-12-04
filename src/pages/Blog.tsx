@@ -5,6 +5,7 @@ import { Cta, Eyebrow, PageHeader } from '../components/ui'
 import { formatDate } from '../lib/format'
 import { archive, sortedPosts } from '../data/posts'
 import { useSeo } from '../hooks/useSeo'
+import SubstackTeaser from '../components/SubstackTeaser'
 
 export default function Blog() {
   useSeo('Journal', 'News, events, activations and media from BG Sports Enterprises: Super Bowl weeks, the ESPYS, Paris Fashion Week, Monaco and more.')
@@ -48,6 +49,8 @@ export default function Blog() {
           </div>
         </div>
       </section>
+
+      <SubstackTeaser />
 
       <section className="bg-paper-2 py-20 sm:py-28">
         <div className="container-x grid gap-12 lg:grid-cols-12">
