@@ -16,6 +16,7 @@ export const site = {
     { label: 'X (Twitter)', href: 'https://twitter.com/BGSportsEntInc', icon: 'x' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/bg-sports', icon: 'linkedin' },
     { label: 'Facebook', href: 'https://www.facebook.com/BGSportsEnterprises', icon: 'facebook' },
+    { label: 'Substack newsletter', href: 'https://bgsport.substack.com/', icon: 'substack' },
   ] as const,
   nav: [
     { label: 'Services', to: '/services' },

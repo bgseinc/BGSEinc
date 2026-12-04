@@ -63,6 +63,10 @@ export default function Footer() {
             <li>Los Angeles, CA</li>
             <li>London, UK</li>
           </ul>
+          <p className="eyebrow mt-8 text-white/50">Newsletter</p>
+          <a href="https://bgsport.substack.com/" target="_blank" rel="noreferrer" className="mt-4 inline-block text-white/80 transition-colors hover:text-brand">
+            Read on Substack
+          </a>
           <p className="eyebrow mt-8 text-white/50">Contact</p>
           <a href={`mailto:${site.contactEmail}`} className="mt-4 inline-block text-white/80 transition-colors hover:text-brand">
             {site.contactEmail}

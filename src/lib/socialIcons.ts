@@ -1,4 +1,4 @@
-import { Facebook, Instagram, LinkedIn, XLogo, YouTube } from '../components/Icons'
+import { Facebook, Instagram, LinkedIn, Substack, XLogo, YouTube } from '../components/Icons'
 
 export const socialIcon = {
   instagram: Instagram,
@@ -6,4 +6,5 @@ export const socialIcon = {
   linkedin: LinkedIn,
   facebook: Facebook,
   youtube: YouTube,
+  substack: Substack,
 }

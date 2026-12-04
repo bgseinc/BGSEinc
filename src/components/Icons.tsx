@@ -73,3 +73,9 @@ export const YouTube = (p: SVGProps<SVGSVGElement>) => (
   </svg>
 )
 
+
+export const Substack = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base(p)}>
+    <path d="M4 3h16v2.6H4V3Zm0 4.6h16v2.6H4V7.6ZM4 12.2h16V22l-8-4.5L4 22V12.2Z" />
+  </svg>
+)
