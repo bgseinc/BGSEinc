@@ -29,7 +29,7 @@ export default function SubstackTeaser() {
         <Reveal className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <Eyebrow light>From the newsletter</Eyebrow>
-            <h2 className="display mt-4 text-4xl sm:text-5xl">Brittany&rsquo;s Substack</h2>
+            <h2 className="display mt-4 text-4xl sm:text-5xl">Our CEO, Brittany Gilman&rsquo;s Substack</h2>
           </div>
           <a href={SUBSTACK} target="_blank" rel="noreferrer" className="link-arrow text-sm uppercase tracking-[0.14em] text-white hover:text-brand">
             Subscribe <ArrowRight width={16} height={16} />
