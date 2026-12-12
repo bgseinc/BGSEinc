@@ -2,7 +2,7 @@ import { Button } from '../components/ui'
 import { useSeo } from '../hooks/useSeo'
 
 export default function NotFound() {
-  useSeo('Page not found')
+  useSeo('Page not found', undefined, { noindex: true })
   return (
     <section className="flex min-h-[80vh] items-center bg-ink pt-32 text-white">
       <div className="container-x">

@@ -8,12 +8,37 @@ import Reveal from '../components/Reveal'
 import { Button, Cta, Eyebrow } from '../components/ui'
 import { ArrowUpRight } from '../components/Icons'
 import { getPost, sortedPosts, type Block } from '../data/posts'
-import { useSeo } from '../hooks/useSeo'
+import { absUrl, useSeo } from '../hooks/useSeo'
 
 export default function BlogPost() {
   const { slug = '' } = useParams()
   const post = getPost(slug)
-  useSeo(post?.title ?? 'Journal', post?.excerpt)
+  useSeo(
+    post?.title ?? 'Journal',
+    post?.excerpt,
+    post
+      ? {
+          type: 'article',
+          image: post.cover,
+          jsonLd: {
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: post.title,
+            description: post.excerpt,
+            datePublished: post.date,
+            dateModified: post.date,
+            ...(post.cover ? { image: absUrl(post.cover) } : {}),
+            mainEntityOfPage: absUrl(`/blog/${post.slug}`),
+            author: { '@type': 'Organization', name: 'BG Sports Enterprises Inc.', url: absUrl('/') },
+            publisher: {
+              '@type': 'Organization',
+              name: 'BG Sports Enterprises Inc.',
+              logo: { '@type': 'ImageObject', url: absUrl('/apple-touch-icon.png') },
+            },
+          },
+        }
+      : undefined,
+  )
   const [lb, setLb] = useState<{ imgs: LightboxImage[]; i: number } | null>(null)
   if (!post) return <Navigate to="/blog" replace />
 

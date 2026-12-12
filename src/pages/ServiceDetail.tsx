@@ -4,12 +4,30 @@ import Reveal from '../components/Reveal'
 import { Button, Cta, Eyebrow } from '../components/ui'
 import { ArrowRight } from '../components/Icons'
 import { getService, services } from '../data/services'
-import { useSeo } from '../hooks/useSeo'
+import { absUrl, useSeo } from '../hooks/useSeo'
 
 export default function ServiceDetail() {
   const { slug = '' } = useParams()
   const s = getService(slug)
-  useSeo(s?.title ?? 'Service', s?.short)
+  useSeo(
+    s?.title ?? 'Service',
+    s?.short,
+    s
+      ? {
+          image: s.image,
+          jsonLd: {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: s.title,
+            description: s.short,
+            url: absUrl(`/services/${s.slug}`),
+            serviceType: s.title,
+            areaServed: 'Worldwide',
+            provider: { '@type': 'Organization', name: 'BG Sports Enterprises Inc.', url: absUrl('/') },
+          },
+        }
+      : undefined,
+  )
   if (!s) return <Navigate to="/services" replace />
   const idx = services.findIndex((x) => x.slug === s.slug)
   const next = services[(idx + 1) % services.length]
