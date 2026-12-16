@@ -2,7 +2,7 @@
 // Runs automatically before `npm run build` (see "prebuild" in package.json).
 import { readFileSync, writeFileSync } from 'node:fs'
 
-const BASE = 'https://bgseinc.com'
+const BASE = 'https://www.bgseinc.com'
 const posts = readFileSync(new URL('../src/data/posts.ts', import.meta.url), 'utf8')
 const services = readFileSync(new URL('../src/data/services.ts', import.meta.url), 'utf8')
 

@@ -5,7 +5,7 @@ export const site = {
   slogan: 'Creating Opportunities Beyond The Game.',
   founded: 2007,
   hubs: ['Los Angeles', 'London'],
-  url: 'https://bgseinc.com',
+  url: 'https://www.bgseinc.com',
   // TODO: confirm the inbox that should receive contact-form messages.
   contactEmail: 'info@bgseinc.com',
   // Optional: point this at a form backend (Formspree, Basin, Netlify Forms, etc.).
